@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Faculdade Gaia — Projeto</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+/* VOICE: sóbrio e institucional, como a capa de um dossiê de projeto
+   IDEA: pasta do projeto com fichas de cada documento
+   PICTURE: faixa verde com os números-chave do projeto
+   COLOUR and TYPE: verde Gaia, terracota de destaque; EB Garamond + Public Sans, iguais à apresentação
+   LAYOUT: faixa de título, números-chave, grade de fichas, nota de acesso */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5EF,#0F1F1B);--card:light-dark(#FFFFFF,#18302A);--ink:light-dark(#1B2B27,#E9EFEC);--soft:light-dark(#4F5E58,#A9BDB6);--line:light-dark(#DDD6C8,#2C4A42);--green:#16302B;--acc:#B8582F;--acc2:light-dark(#B8582F,#E59A72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Public Sans',Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-family:'EB Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--green);color:#F6F3EC}
+.hero p.k{margin:0 0 12px;font-weight:700;color:#E59A72}
+.hero h1{font-size:clamp(34px,5vw,52px);max-width:900px}
+.hero .sub{margin:16px 0 0;max-width:680px;color:#C9D8D2;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.stat{border-top:3px solid #E59A72;padding-top:14px}
+.stat b{display:block;font-family:'EB Garamond',Georgia,serif;font-size:clamp(28px,3.4vw,40px);font-weight:600;line-height:1.1;white-space:nowrap}
+.stat span{color:#C9D8D2;font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band hero">
+<div class="wrap">
+<p class="k">Faculdade Gaia · Sorocaba/SP</p>
+<h1>Captação, matrículas e gestão inicial do curso de Direito noturno</h1>
+<p class="sub">Todos os documentos do projeto em um só lugar: o plano de ação, a análise SWOT, a apresentação para a direção, o estudo financeiro, o painel 5W2H, o CRM de captação e os arquivos da landing page.</p>
+<div class="stats">
+<div class="stat"><b>25</b><span>matrículas pagantes: as vagas do noturno</span></div>
+<div class="stat"><b>R$ 899</b><span>mensalidade líquida</span></div>
+<div class="stat"><b>R$ 13,8 mil</b><span>capital de giro com reserva</span></div>
+<div class="stat"><b>31/01</b><span>data de corte proposta da turma 1</span></div>
+</div>
+</div>
+</header>
+
+<style>
+.docs h2{font-size:clamp(28px,3vw,36px);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{border-color:var(--acc2);transform:translateY(-2px);outline:none}
+.card .t{font-size:14px;font-weight:700;color:var(--acc2)}
+.card h3{margin:0;font-size:22px;line-height:1.25}
+.card p{margin:0;color:var(--soft)}
+.card .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--acc2)}
+.card:last-child:nth-child(odd){grid-column:1/-1}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="band docs">
+<div class="wrap">
+<h2>Documentos do projeto</h2>
+<div class="grid">
+<a class="card" href="https://docs.google.com/document/d/1a6lWgOZPxDR48j-xAqPNNOQd6GVmuufxXWXgB66fAXI/edit" target="_blank" rel="noopener">
+<span class="t">Google Docs · versão 1.4</span>
+<h3>Plano de Ação</h3>
+<p>Resumo executivo, públicos e canais de captação, funil, estrutura tecnológica, os seis componentes, cronograma de 90 dias, orçamento, riscos, premissas regulatórias e as 13 deliberações.</p>
+<span class="go">Abrir o plano →</span>
+</a>
+<a class="card" href="https://docs.google.com/document/d/1CtGqiJLblg-KGzrjU9N8bzerNhkAo9NHibUtknONZNg/edit" target="_blank" rel="noopener">
+<span class="t">Google Docs</span>
+<h3>Análise SWOT</h3>
+<p>Forças, fraquezas, oportunidades e ameaças da Faculdade Gaia em Sorocaba/SP.</p>
+<span class="go">Abrir a análise →</span>
+</a>
+<a class="card" href="https://docs.google.com/presentation/d/1ebI8ubbXkEKE_DtnjRtzSPMp-NQdyKNSSE0g2Y9-LjY/edit" target="_blank" rel="noopener">
+<span class="t">Google Apresentações · 24 slides</span>
+<h3>Apresentação do Plano de Ação</h3>
+<p>Síntese para aprovação do escopo pela direção, com o semestre mês a mês, o capital de giro necessário e as deliberações para decisão.</p>
+<span class="go">Abrir a apresentação →</span>
+</a>
+<a class="card" href="https://docs.google.com/spreadsheets/d/1D0tdCtA2Z0zq-Y729nTsnbPbUAnlBGrqw7vJ0_L4Y5c/edit" target="_blank" rel="noopener">
+<span class="t">Google Planilhas · 6 abas</span>
+<h3>Estudo financeiro do 1º semestre</h3>
+<p>DRE mensal com IBS/CBS e ISS, fluxo de caixa de dezembro a julho, cenário em que a turma não fecha, Naturologia, fluxo consolidado com ponto de equilíbrio por turma e premissas editáveis (25 vagas, R$ 899, carga horária de 3.700 h e 50% via marketplaces).</p>
+<span class="go">Abrir o estudo →</span>
+</a>
+<a class="card" href="https://docs.google.com/spreadsheets/d/1yQMS2hMxKgAPqXtQJ5-dQlBA0zM2Xifwiz5sceARC-o/edit" target="_blank" rel="noopener">
+<span class="t">Google Planilhas · 34 ações</span>
+<h3>Painel 5W2H</h3>
+<p>O quê, por quê, onde, quando, quem, como e quanto de cada ação do plano, com status, prazos e investimento previsto.</p>
+<span class="go">Abrir o painel →</span>
+</a>
+<a class="card" href="https://docs.google.com/spreadsheets/d/1iAWdUbKHO-FQydPFttktttXsq5WMO6SeZtcBFT9GUJY/edit" target="_blank" rel="noopener">
+<span class="t">Google Planilhas · turma 2027/1</span>
+<h3>CRM de Captação 2027/1</h3>
+<p>Base de leads recebidos pela landing page, com etapa do funil, contato e acompanhamento de cada candidato até a matrícula.</p>
+<span class="go">Abrir o CRM →</span>
+</a>
+</div>
+</div>
+</main>
+
+<style>
+.gd{padding-top:0}
+.gd h2{font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.gd p.lead{margin:0 0 20px;color:var(--soft);max-width:760px}
+.gl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gl a{display:flex;align-items:center;gap:10px;min-height:56px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:inherit;text-decoration:none;font-weight:600}
+.gl a:hover,.gl a:focus-visible{border-color:var(--acc2);outline:none}
+.gl small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+@media(max-width:800px){.gl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band gd">
+<div class="wrap">
+<h2>Landing page e demais arquivos</h2>
+<p class="lead">Arquivos técnicos da landing page de captação, prévia visual e a versão anterior da apresentação, todos na pasta do projeto no Drive.</p>
+<div class="gl">
+<a href="https://drive.google.com/drive/folders/1oa5a430HhnprjeayuAOENcUfXFf3hb0l" target="_blank" rel="noopener"><span>Pasta do projeto<small>Google Drive · todos os arquivos</small></span></a>
+<a href="https://drive.google.com/drive/folders/16lHHhhYf1atoAaqGQFXEZfdIoXcZNZl3" target="_blank" rel="noopener"><span>Pasta LandingPage<small>Google Drive · 3 arquivos</small></span></a>
+<a href="https://drive.google.com/file/d/1dOSKTBtWlG_v3au4vIC7OZ0BwxnTVFDy/view" target="_blank" rel="noopener"><span>index.html<small>Página da landing page</small></span></a>
+<a href="https://drive.google.com/file/d/1A_YoydiZcn0FOq2cPIZRCRn_AOG-3wa0/view" target="_blank" rel="noopener"><span>Codigo.gs<small>Apps Script que grava os leads no CRM</small></span></a>
+<a href="https://drive.google.com/file/d/1pxtkGoJ9vkOYyQ67DGbpwknIBBGlqgjN/view" target="_blank" rel="noopener"><span>LEIA-ME de implantação<small>Passo a passo para publicar a landing page</small></span></a>
+<a href="https://drive.google.com/file/d/16eSh565ZmACnWG7sgpUDgDZSePKn2puQ/view" target="_blank" rel="noopener"><span>Prévia do topo da landing page<small>Imagem PNG</small></span></a>
+<a href="https://docs.google.com/presentation/d/11ift0OSeH-dTIWqoESBQ2wTOr4cIQZTf3zo1dJNbeq4/edit" target="_blank" rel="noopener"><span>Apresentação: versão anterior<small>Plano de Ação Captação e Gestão Inicial · 04/12</small></span></a>
+</div>
+</div>
+</section>
+
+<style>
+.note{border-top:1px solid var(--line)}
+.note p{margin:0;max-width:760px;color:var(--soft);font-size:15px}
+</style>
+<footer class="band note">
+<div class="wrap">
+<p>Inventário atualizado em 06/12/2026: 11 arquivos na pasta do projeto no Google Drive, incluindo os 3 da subpasta LandingPage. Se algum pedir acesso, solicite pelo próprio Google ou avise o responsável pelo projeto.</p>
+</div>
+</footer>
+
+</body>
+</html>
