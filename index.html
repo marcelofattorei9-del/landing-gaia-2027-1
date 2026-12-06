@@ -92,7 +92,9 @@ section{padding:96px 0}
 .centro{text-align:center;max-width:720px;margin:0 auto 3.2rem}
 .centro p{color:#566060}
 .cursos{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
-.curso{border:1px solid #e1e8e8;border-radius:var(--raio);padding:36px;position:relative;overflow:hidden;background:#fff}
+.curso{border:1px solid #e1e8e8;border-radius:var(--raio);padding:36px;position:relative;overflow:hidden;background:#fff;display:flex;flex-direction:column;align-items:flex-start}
+.curso ul{align-self:stretch}
+.curso .btn{margin-top:auto}
 .curso::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--turquesa)}
 .curso h3{font-size:2.2rem;color:var(--preto);margin:.4rem 0 .8rem}
 .curso .tag{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--turquesa-esc)}
@@ -210,7 +212,7 @@ footer p{margin-bottom:.5rem}
       <div class="aviso-demo" id="aviso-demo">Modo demonstração: a URL do Apps Script ainda não foi configurada. Os cadastros ficam salvos só neste navegador.</div>
       <form id="form-lead" novalidate>
         <h2>Pré-inscrição 2027/1</h2>
-        <p class="sub">Leva menos de 1 minuto. Sem compromisso.</p>
+        <p class="sub">Leva menos de um minuto. Sem compromisso.</p>
 
         <div class="campo"><label for="nome">Nome completo *</label>
           <input id="nome" name="nome" autocomplete="name" required>
@@ -333,8 +335,8 @@ footer p{margin-bottom:.5rem}
   <div class="container">
     <div class="centro">
       <span class="eyebrow">O que é ser Gaia?</span>
-      <h2>Faça com o jeito Gaia de ser</h2>
-      <p>A Faculdade Gaia chegou para romper padrões pré-estabelecidos na educação. Esqueça tudo que você já viu ou ouviu: aqui você é protagonista da sua própria evolução.</p>
+      <h2>Estude do jeito Gaia de ser</h2>
+      <p>A Faculdade Gaia chegou para romper padrões preestabelecidos na educação. Esqueça tudo que você já viu ou ouviu: aqui você é protagonista da sua própria evolução.</p>
     </div>
     <div class="pilares">
       <div class="pilar"><div class="num">01</div><h3>Visão sistêmica</h3><p>Conteúdos conectados entre si e com o mundo real, para entender o todo e não só as partes.</p></div>
