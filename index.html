@@ -519,11 +519,17 @@ const WHATSAPP = "5515991435515";
         localStorage.setItem(KEY, JSON.stringify(lista));
         atualizaDemo();
       } else {
-        // no-cors: o Apps Script não devolve cabeçalhos CORS; o envio chega normalmente na planilha
-        await fetch(SCRIPT_URL, { method:'POST', mode:'no-cors', body: dados });
+        // Lê a resposta do Apps Script ({ok:true,id} ou {ok:false,erro}).
+        // Corpo em URLSearchParams = requisição "simples" (sem preflight); a resposta do Apps Script permite CORS.
+        // Só mostra "recebida" quando a planilha confirmou a gravação.
+        const resp = await fetch(SCRIPT_URL, { method:'POST', body: dados });
+        let r = null;
+        try { r = await resp.json(); } catch (_) { /* resposta não é JSON */ }
+        if (!r || r.ok !== true) throw new Error((r && r.erro) || ('Resposta inesperada do servidor (HTTP ' + resp.status + ')'));
       }
       sucesso(form.nome.value);
     } catch (e) {
+      console.error('Pré-inscrição não gravada:', e);
       btn.disabled = false; btn.textContent = 'Quero garantir minha vaga';
       alert('Não foi possível enviar agora. Verifique sua conexão ou fale conosco pelo WhatsApp (15) 99143-5515.');
     }
